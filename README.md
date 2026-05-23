@@ -33,7 +33,7 @@ This project covers all required EDA items:
 3. Algorithms to accomplish the goal
 4. Multiple visualizations
 5. GitHub-ready notebook and GitHub Pages file
-6. Short writeup and one-minute presentation script
+6. Short writeup 
 
 ## Project files
 ```text
@@ -66,11 +66,3 @@ If Kaggle automatic download fails:
 2. Put the CSV files into the `data/` folder.
 3. Run the notebook again.
 
-## GitHub Pages setup
-1. Create a GitHub repository.
-2. Upload all project files.
-3. Go to **Settings → Pages**.
-4. Choose branch: `main`.
-5. Choose folder: `/docs`.
-6. Save.
-7. Submit the notebook link and GitHub Pages link.
